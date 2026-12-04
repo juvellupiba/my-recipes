@@ -1,4 +1,5 @@
 #My Adobo
 suka
-toyo
+soy sauce
 manok
+laurel
