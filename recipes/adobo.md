@@ -1,4 +1,4 @@
-#My Adobo 
-"suka" 
-"toyo" 
-"manok" 
+#My Adobo
+suka
+toyo
+manok
